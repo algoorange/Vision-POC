@@ -1,0 +1,5 @@
+# Ignore raw input media folder
+input/
+
+output_tagged.mp4
+
